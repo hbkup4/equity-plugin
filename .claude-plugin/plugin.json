@@ -1,0 +1,6 @@
+{
+  "name": "equity-analyst",
+  "version": "0.1.0",
+  "description": "Equity analyst coverage plugin: start coverage, ingest earnings information into proposals, propose and apply valuation assumptions only on exact agreement, value with DCF and multiples in Excel, and report status. US-listed, non-financial, USD reporters only.",
+  "keywords": ["equity-research", "valuation", "dcf", "multiples"]
+}
